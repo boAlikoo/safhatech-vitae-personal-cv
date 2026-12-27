@@ -1,0 +1,111 @@
+{
+  "id": "rana-fakhoury",
+  "initials": "RF",
+  "name": {
+    "en": "Rana Fakhoury",
+    "ar": "رنا فاخوري"
+  },
+  "headline": {
+    "en": "Senior accountant",
+    "ar": "محاسبة أولى"
+  },
+  "headlineStrong": {
+    "en": "and financial",
+    "ar": "ومتخصّصة في"
+  },
+  "headlineAccent": {
+    "en": "reporting specialist.",
+    "ar": "التقارير المالية."
+  },
+  "intro": {
+    "en": "I keep the accounts of growing companies accurate, on time and easy to read — from daily bookkeeping to the monthly close and the reports managers rely on.",
+    "ar": "أحافظ على حسابات الشركات النامية دقيقة وفي وقتها وسهلة القراءة، من القيود اليومية إلى الإقفال الشهري والتقارير التي يعتمد عليها المدراء."
+  },
+  "location": {
+    "en": "Beirut, Lebanon",
+    "ar": "بيروت، لبنان"
+  },
+  "portrait": {
+    "src": "/images/portrait.webp",
+    "alt": {
+      "en": "Rana, a fictional accountant, holding a folder in a bright office",
+      "ar": "رنا، محاسبة خيالية، تحمل ملفاً في مكتب مضيء"
+    },
+    "width": 1000,
+    "height": 1250
+  },
+  "aboutPhoto": {
+    "src": "/images/office-desk.webp",
+    "alt": {
+      "en": "Financial reports, a calculator and a pen on a white desk",
+      "ar": "تقارير مالية وآلة حاسبة وقلم على مكتب أبيض"
+    },
+    "width": 1400,
+    "height": 1050
+  },
+  "bio": [
+    {
+      "en": "I started in audit, which taught me to read a set of accounts the way an outsider does. Since then I have worked inside companies, where the job is to make sure the numbers are right before anyone has to check them.",
+      "ar": "بدأتُ في التدقيق، وتعلّمت هناك أن أقرأ الحسابات بعين شخص من الخارج. بعدها عملت داخل الشركات، حيث تكون المهمّة التأكّد من صحّة الأرقام قبل أن يحتاج أحد إلى مراجعتها."
+    },
+    {
+      "en": "Today I lead the monthly close for a logistics company, prepare reports for management and work closely with the external auditors. I like clear processes, tidy files and explaining figures in plain words.",
+      "ar": "أقود اليوم الإقفال الشهري في شركة نقل وخدمات لوجستية، وأعدّ التقارير للإدارة، وأعمل عن قرب مع المدقّقين الخارجيين. أحبّ الإجراءات الواضحة والملفات المرتّبة وشرح الأرقام بكلمات بسيطة."
+    },
+    {
+      "en": "My next step is a finance team lead role, where I can help a small team grow and bring better reporting to the whole company.",
+      "ar": "خطوتي التالية دور قيادي في فريق مالي، أساعد فيه فريقاً صغيراً على التطوّر وأقدّم تقارير أفضل للشركة كلها."
+    }
+  ],
+  "interests": [
+    {
+      "en": "Process improvement",
+      "ar": "تحسين الإجراءات"
+    },
+    {
+      "en": "Mentoring junior staff",
+      "ar": "توجيه الموظفين الجدد"
+    },
+    {
+      "en": "Hiking",
+      "ar": "المشي في الطبيعة"
+    }
+  ],
+  "contactHeading": {
+    "en": "Open to new",
+    "ar": "منفتحة على"
+  },
+  "contactAccent": {
+    "en": "opportunities.",
+    "ar": "فرص جديدة."
+  },
+  "contactIntro": {
+    "en": "I’m happy to share references and talk about full-time roles in Beirut or remote positions.",
+    "ar": "يسعدني تقديم المراجع والحديث عن وظائف بدوام كامل في بيروت أو عن بُعد."
+  },
+  "contact": {
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "linkedin": "",
+    "github": "",
+    "instagram": "",
+    "additional": []
+  },
+  "cv": {
+    "path": "/documents/rana-fakhoury-cv.pdf",
+    "filename": "Rana-Fakhoury-CV.pdf"
+  },
+  "metadata": {
+    "title": {
+      "en": "Rana Fakhoury | Senior accountant",
+      "ar": "رنا فاخوري | محاسبة أولى"
+    },
+    "description": {
+      "en": "CV and professional profile of Rana Fakhoury, a fictional senior accountant in Beirut.",
+      "ar": "السيرة الذاتية والملف المهني لرنا فاخوري، محاسبة أولى خيالية في بيروت."
+    },
+    "image": "/images/share.webp",
+    "favicon": "/favicon.svg"
+  }
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "arabic",
+    "title": {
+      "en": "Arabic",
+      "ar": "العربية"
+    },
+    "description": {
+      "en": "Native",
+      "ar": "اللغة الأم"
+    }
+  },
+  {
+    "id": "english",
+    "title": {
+      "en": "English",
+      "ar": "الإنجليزية"
+    },
+    "description": {
+      "en": "Fluent",
+      "ar": "بطلاقة"
+    }
+  },
+  {
+    "id": "french",
+    "title": {
+      "en": "French",
+      "ar": "الفرنسية"
+    },
+    "description": {
+      "en": "Professional working level",
+      "ar": "مستوى عمل مهني"
+    }
+  }
+]

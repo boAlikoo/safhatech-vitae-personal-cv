@@ -1,0 +1,97 @@
+[
+  {
+    "id": "cedar-logistics",
+    "position": {
+      "en": "Senior accountant",
+      "ar": "محاسبة أولى"
+    },
+    "organization": {
+      "en": "Cedar Logistics (fictional company)",
+      "ar": "سيدر للخدمات اللوجستية (شركة خيالية)"
+    },
+    "location": {
+      "en": "Beirut",
+      "ar": "بيروت"
+    },
+    "start": "2021",
+    "end": null,
+    "description": {
+      "en": "Leads the monthly close and management reporting for a regional logistics company.",
+      "ar": "تقود الإقفال الشهري والتقارير الإدارية لشركة خدمات لوجستية إقليمية."
+    },
+    "responsibilities": [
+      {
+        "en": "Monthly close and reconciliations",
+        "ar": "الإقفال الشهري والتسويات"
+      },
+      {
+        "en": "Management and board reports",
+        "ar": "تقارير الإدارة ومجلس الإدارة"
+      },
+      {
+        "en": "Main contact for external auditors",
+        "ar": "التواصل الرئيسي مع المدقّقين الخارجيين"
+      },
+      {
+        "en": "Coaching two junior accountants",
+        "ar": "توجيه محاسبَين مبتدئَين"
+      }
+    ]
+  },
+  {
+    "id": "nasr-partners",
+    "position": {
+      "en": "Accountant",
+      "ar": "محاسبة"
+    },
+    "organization": {
+      "en": "Nasr & Partners (fictional firm)",
+      "ar": "نصر وشركاه (شركة خيالية)"
+    },
+    "location": {
+      "en": "Beirut",
+      "ar": "بيروت"
+    },
+    "start": "2018",
+    "end": "2021",
+    "description": {
+      "en": "Full-cycle accounting for small and medium clients in trade and services.",
+      "ar": "محاسبة كاملة لعملاء صغار ومتوسطين في التجارة والخدمات."
+    },
+    "responsibilities": [
+      {
+        "en": "Bookkeeping and VAT returns",
+        "ar": "مسك الدفاتر وتصاريح الضريبة على القيمة المضافة"
+      },
+      {
+        "en": "Payroll for client companies",
+        "ar": "الرواتب لشركات العملاء"
+      },
+      {
+        "en": "Year-end files for audit",
+        "ar": "ملفات نهاية السنة للتدقيق"
+      }
+    ]
+  },
+  {
+    "id": "mounir-audit",
+    "position": {
+      "en": "Audit assistant",
+      "ar": "مساعدة تدقيق"
+    },
+    "organization": {
+      "en": "Mounir Audit Office (fictional firm)",
+      "ar": "مكتب منير للتدقيق (مكتب خيالي)"
+    },
+    "location": {
+      "en": "Jounieh",
+      "ar": "جونيه"
+    },
+    "start": "2016",
+    "end": "2018",
+    "description": {
+      "en": "Supported audits of retail and manufacturing companies.",
+      "ar": "المساعدة في تدقيق حسابات شركات تجزئة وتصنيع."
+    }
+  }
+]

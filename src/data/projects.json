@@ -1,0 +1,100 @@
+[
+  {
+    "images": [],
+    "liveUrl": "",
+    "githubUrl": "",
+    "featured": true,
+    "visible": true,
+    "demo": true,
+    "id": "month-end-close",
+    "order": 1,
+    "title": {
+      "en": "A clearer month-end close",
+      "ar": "إقفال شهري أوضح"
+    },
+    "category": {
+      "en": "Process improvement",
+      "ar": "تحسين الإجراءات"
+    },
+    "summary": {
+      "en": "One shared checklist for the monthly close, so reports were ready earlier with fewer corrections.",
+      "ar": "قائمة مهام مشتركة للإقفال الشهري، لتصبح التقارير جاهزة أبكر وبتصحيحات أقل."
+    },
+    "description": {
+      "en": "Each person on the team used to keep their own list. I mapped every step of the close, agreed owners and deadlines with the team, and turned it into one shared checklist with a short review at the end of each month.",
+      "ar": "كان لكل شخص في الفريق قائمته الخاصة. رسمتُ كل خطوات الإقفال، واتفقت مع الفريق على المسؤوليات والمواعيد، وحوّلتها إلى قائمة مشتركة واحدة مع مراجعة قصيرة في نهاية كل شهر."
+    },
+    "cover": {
+      "src": "/images/month-end-close.webp",
+      "alt": {
+        "en": "Two colleagues review printed reports together at an office table",
+        "ar": "زميلان يراجعان تقارير مطبوعة معاً على طاولة مكتب"
+      },
+      "width": 1600,
+      "height": 1100
+    },
+    "skills": [
+      {
+        "en": "Month-end close",
+        "ar": "الإقفال الشهري"
+      },
+      {
+        "en": "Teamwork",
+        "ar": "العمل الجماعي"
+      },
+      {
+        "en": "Excel",
+        "ar": "Excel"
+      }
+    ]
+  },
+  {
+    "images": [],
+    "liveUrl": "",
+    "githubUrl": "",
+    "featured": false,
+    "visible": true,
+    "demo": true,
+    "id": "erp-migration",
+    "order": 2,
+    "title": {
+      "en": "Moving the accounts to an ERP",
+      "ar": "نقل الحسابات إلى نظام ERP"
+    },
+    "category": {
+      "en": "Systems project",
+      "ar": "مشروع أنظمة"
+    },
+    "summary": {
+      "en": "Helped move the company’s accounts from spreadsheets to an accounting system.",
+      "ar": "ساعدتُ في نقل حسابات الشركة من جداول البيانات إلى نظام محاسبي."
+    },
+    "description": {
+      "en": "I prepared the chart of accounts, checked the opening balances line by line and wrote short guides for colleagues. After launch I trained the team and handled their questions during the first closes.",
+      "ar": "جهّزتُ دليل الحسابات، وراجعت الأرصدة الافتتاحية بنداً بنداً، وكتبت أدلّة قصيرة للزملاء. بعد الإطلاق درّبت الفريق وأجبت عن أسئلتهم خلال أوّل عمليات إقفال."
+    },
+    "cover": {
+      "src": "/images/erp-migration.webp",
+      "alt": {
+        "en": "An accountant works with a calculator and folders at a desk by large windows",
+        "ar": "محاسبة تعمل بآلة حاسبة وملفات على مكتب قرب نوافذ كبيرة"
+      },
+      "width": 1600,
+      "height": 1100
+    },
+    "skills": [
+      {
+        "en": "SAP Business One",
+        "ar": "SAP Business One"
+      },
+      {
+        "en": "Training",
+        "ar": "التدريب"
+      },
+      {
+        "en": "Data checks",
+        "ar": "تدقيق البيانات"
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "ifrs",
+    "title": {
+      "en": "IFRS reporting certificate",
+      "ar": "شهادة في معايير التقارير المالية الدولية"
+    },
+    "description": {
+      "en": "Course on international financial reporting standards (sample entry).",
+      "ar": "دورة في المعايير الدولية لإعداد التقارير المالية (مثال توضيحي)."
+    }
+  },
+  {
+    "id": "excel-finance",
+    "title": {
+      "en": "Advanced Excel for finance",
+      "ar": "Excel المتقدّم للمالية"
+    },
+    "description": {
+      "en": "Online course: models, pivot tables and reporting (sample entry).",
+      "ar": "دورة إلكترونية: نماذج وجداول محورية وتقارير (مثال توضيحي)."
+    }
+  },
+  {
+    "id": "leadership",
+    "title": {
+      "en": "Team leadership workshop",
+      "ar": "ورشة قيادة الفرق"
+    },
+    "description": {
+      "en": "Three-day training for new team leads (sample entry).",
+      "ar": "تدريب لثلاثة أيام لقادة الفرق الجدد (مثال توضيحي)."
+    }
+  }
+]

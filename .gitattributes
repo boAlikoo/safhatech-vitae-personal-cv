@@ -1,0 +1,2 @@
+# Keep the CV byte-for-byte: line-ending conversion would break its PDF structure.
+*.pdf binary

@@ -1,0 +1,145 @@
+[
+  {
+    "id": "financial-reporting",
+    "label": {
+      "en": "Financial reporting",
+      "ar": "التقارير المالية"
+    },
+    "kind": "professional",
+    "category": {
+      "en": "Accounting",
+      "ar": "المحاسبة"
+    },
+    "order": 1
+  },
+  {
+    "id": "month-end-close",
+    "label": {
+      "en": "Month-end close",
+      "ar": "الإقفال الشهري"
+    },
+    "kind": "professional",
+    "category": {
+      "en": "Accounting",
+      "ar": "المحاسبة"
+    },
+    "order": 2
+  },
+  {
+    "id": "reconciliations",
+    "label": {
+      "en": "Reconciliations",
+      "ar": "التسويات"
+    },
+    "kind": "professional",
+    "category": {
+      "en": "Accounting",
+      "ar": "المحاسبة"
+    },
+    "order": 3
+  },
+  {
+    "id": "vat-payroll",
+    "label": {
+      "en": "VAT and payroll",
+      "ar": "الضريبة والرواتب"
+    },
+    "kind": "professional",
+    "category": {
+      "en": "Accounting",
+      "ar": "المحاسبة"
+    },
+    "order": 4
+  },
+  {
+    "id": "budgeting",
+    "label": {
+      "en": "Budgeting and forecasting",
+      "ar": "الموازنات والتوقّعات"
+    },
+    "kind": "professional",
+    "category": {
+      "en": "Management",
+      "ar": "الإدارة"
+    },
+    "order": 5
+  },
+  {
+    "id": "audit-prep",
+    "label": {
+      "en": "Audit preparation",
+      "ar": "التحضير للتدقيق"
+    },
+    "kind": "professional",
+    "category": {
+      "en": "Management",
+      "ar": "الإدارة"
+    },
+    "order": 6
+  },
+  {
+    "id": "coaching",
+    "label": {
+      "en": "Coaching junior staff",
+      "ar": "توجيه الموظفين الجدد"
+    },
+    "kind": "professional",
+    "category": {
+      "en": "Management",
+      "ar": "الإدارة"
+    },
+    "order": 7
+  },
+  {
+    "id": "excel",
+    "label": {
+      "en": "Excel (advanced)",
+      "ar": "Excel (متقدّم)"
+    },
+    "kind": "technical",
+    "category": {
+      "en": "Software",
+      "ar": "البرامج"
+    },
+    "order": 8
+  },
+  {
+    "id": "sap-b1",
+    "label": {
+      "en": "SAP Business One",
+      "ar": "SAP Business One"
+    },
+    "kind": "technical",
+    "category": {
+      "en": "Software",
+      "ar": "البرامج"
+    },
+    "order": 9
+  },
+  {
+    "id": "quickbooks",
+    "label": {
+      "en": "QuickBooks",
+      "ar": "QuickBooks"
+    },
+    "kind": "technical",
+    "category": {
+      "en": "Software",
+      "ar": "البرامج"
+    },
+    "order": 10
+  },
+  {
+    "id": "power-bi",
+    "label": {
+      "en": "Power BI",
+      "ar": "Power BI"
+    },
+    "kind": "technical",
+    "category": {
+      "en": "Software",
+      "ar": "البرامج"
+    },
+    "order": 11
+  }
+]

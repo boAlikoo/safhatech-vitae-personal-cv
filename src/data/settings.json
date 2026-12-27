@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "defaultLanguage": "en",
+  "secondaryAction": "cv",
+  "copyright": true,
+  "demo": true,
+  "sections": {
+    "work": true,
+    "about": true,
+    "experience": true,
+    "education": true,
+    "skills": true,
+    "contact": true,
+    "certifications": true,
+    "achievements": false,
+    "languages": true,
+    "services": false
+  }
+}

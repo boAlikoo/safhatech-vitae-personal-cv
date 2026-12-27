@@ -1,0 +1,15 @@
+{
+  "background": "#f0f7fa",
+  "secondary": "#c6e1e8",
+  "primary": "#263e4a",
+  "paper": "#ffffff",
+  "accent": "#5794a5",
+  "text": "#263e4a",
+  "muted": "#456068",
+  "border": "#e9d9a9",
+  "headingFont": "Newsreader, Georgia, serif",
+  "bodyFont": "Public Sans, system-ui, sans-serif",
+  "arabicFont": "IBM Plex Sans Arabic, system-ui, sans-serif",
+  "contentWidth": "76rem",
+  "gutter": "clamp(1.1rem, 4.5vw, 3.5rem)"
+}

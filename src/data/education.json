@@ -1,0 +1,40 @@
+[
+  {
+    "id": "msc-finance",
+    "institution": {
+      "en": "Beirut Business School (fictional)",
+      "ar": "كلية بيروت لإدارة الأعمال (خيالية)"
+    },
+    "degree": {
+      "en": "Master’s degree",
+      "ar": "ماجستير"
+    },
+    "field": {
+      "en": "Finance",
+      "ar": "المالية"
+    },
+    "start": "2019",
+    "end": "2021",
+    "description": {
+      "en": "Part-time programme alongside work.",
+      "ar": "برنامج بدوام جزئي إلى جانب العمل."
+    }
+  },
+  {
+    "id": "bba-accounting",
+    "institution": {
+      "en": "Mount Lebanon University (fictional)",
+      "ar": "جامعة جبل لبنان (خيالية)"
+    },
+    "degree": {
+      "en": "Bachelor’s degree",
+      "ar": "إجازة"
+    },
+    "field": {
+      "en": "Accounting",
+      "ar": "المحاسبة"
+    },
+    "start": "2012",
+    "end": "2016"
+  }
+]
